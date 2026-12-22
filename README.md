@@ -1,8 +1,8 @@
 # 📡 Portable Headless Wireless Audit Rig (Raspberry Pi 4B)
 
-![Kali Linux](https://shields.io)
-![Raspberry Pi](https://shields.io)
-![Bash](https://shields.io)
+![Kali Linux](https://img.shields.io/badge/OS-Kali%20Linux%20ARM64-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Hardware-Raspberry%20Pi%204B-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Bash](https://img.shields.io/badge/Automation-Bash%20CLI-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
 A self-contained, battery-powered, headless wireless security auditing rig engineered to operate stealthily inside a backpack and be controlled entirely via a smartphone SSH terminal.
 
