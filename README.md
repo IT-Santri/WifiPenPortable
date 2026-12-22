@@ -44,6 +44,27 @@ A self-contained, battery-powered, headless wireless security auditing rig engin
 └─────────────────────────────────────────────────────────
 
 ```
+## 🔌 Seamless Connectivity & Terminal UX Engineering
+
+Designed for rapid field deployment without a monitor or keyboard, the rig features zero-friction networking and a responsive terminal interface:
+
+* **Fallback Static IP on USB Tethering:** Configured a custom `NetworkManager` dispatcher hook (`/etc/NetworkManager/dispatcher.d/99-usb-static`) that automatically assigns a fallback static IP (`192.168.42.x`) to the `usb0` interface alongside Android DHCP—guaranteeing instant SSH reachability over USB tethering.
+* **Zero-Prompt SSH Workflow:** Combined `~/.hushlogin` suppression, pre-shared SSH keys, and a single-word Termux alias (`pi`) for one-tap connection from a smartphone.
+* **Adaptive Responsive CLI (`IT-Santri` Menu):** Built a custom terminal UI (`/usr/local/bin/menu`) with a Python startup splash animation that dynamically scales ASCII borders and status bars to fit both narrow smartphone screens (Termux) and wide desktop terminals.
+
+---
+
+## 📋 Control Menu Architecture (`IT-Santri CLI`)
+
+| Option | Mode Name | Technical Function & Automation |
+| :---: | :--- | :--- |
+| **1** | **CAPTURE MODE** | Switches external wireless adapter to `Monitor Mode` and captures EAPOL Handshakes / PMKIDs to `~/captures/`. |
+| **2** | **WARDRIVING** | Launches Kismet Radar Web UI (`port 2501`) paired with smartphone NMEA GPS streaming (`port 4352`). |
+| **3** | **EXTRACT HASH** | Batch-converts captured `.pcapng` files into Hashcat-ready `.22000` hash formats. |
+| **4** | **RESET WIFI** | Restores wireless interfaces back to `Managed Mode` and restarts `NetworkManager`. |
+| **5** | **STEALTH CLI** | Unloads the desktop GUI (`multi-user.target`) to keep idle RAM <300MB and extend battery life inside a backpack. |
+| **6** | **DESKTOP GUI** | Re-enables the graphical desktop environment when visual tools are required. |
+| **0** | **EXIT** | Exits the interactive menu cleanly into the standard Kali Linux shell. |
 
 ---
 
