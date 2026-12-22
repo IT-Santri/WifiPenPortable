@@ -82,3 +82,5 @@ To eliminate the need for a laptop, keyboard, or external monitor in the field, 
 * **Embedded Linux Optimization:** Headless Kali Linux tuning, `systemd` target management, and thermal/power efficiency on ARM64 hardware.
 * **Bash Scripting & UX:** Designing error-resistant terminal menus optimized for mobile SSH workflows.
 * **Wireless Networking:** 802.11a/b/g/n/ac interface management, monitor mode configuration, and RF reconnaissance.
+### 📂 Automation Sample
+* View NetworkManager USB fallback hook: [`scripts/99-usb-static.sh`](scripts/99-usb-static.sh)
