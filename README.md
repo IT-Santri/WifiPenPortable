@@ -35,13 +35,14 @@ A self-contained, battery-powered, headless wireless security auditing rig engin
 [ Smartphone (Termux / SSH Client + GPS) ]
                    │
                    ▼ (SSH over Local Wi-Fi / USB Tethering)
-┌─────────────────────────────────────────────────────────┐
-│  Raspberry Pi 4B (Kali Linux - Headless CLI Mode)       │
-│                                                         │
-│  ├── 💻 Custom Bash Control Menu ("IT-Santri CLI")      │
-│  ├── 📶 wlan1 (TP-Link v1) ──► Packet Capture / Audit   │
-│  └── 📡 wlan2 (Dual-Band)  ──► 2.4GHz/5GHz Reconnaissance│
-└─────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────
+│  🍓 Raspberry Pi 4B (Kali Linux - Headless CLI Mode)
+│
+│  ├── 💻 Custom Bash Control Menu ("IT-Santri CLI")
+│  ├── 📶 wlan1 (TP-Link v1) ──► Packet Capture / Audit
+│  └── 📡 wlan2 (Dual-Band)  ──► 2.4GHz/5GHz Reconnaissance
+└─────────────────────────────────────────────────────────
+
 ```
 
 ---
